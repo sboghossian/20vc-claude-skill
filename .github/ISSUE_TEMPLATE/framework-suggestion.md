@@ -1,9 +1,9 @@
 ---
 name: Framework Suggestion
 about: Suggest a new framework or improvement based on a 20VC episode
-title: '[FRAMEWORK] '
+title: "[FRAMEWORK] "
 labels: enhancement
-assignees: ''
+assignees: ""
 ---
 
 **Episode / Guest**
